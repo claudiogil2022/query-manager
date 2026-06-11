@@ -1,0 +1,14 @@
+package com.vmetrix.querymanager.exception;
+
+/** Thrown when metadata cannot be loaded or is in an inconsistent state. */
+public class MetadataException extends RuntimeException {
+
+    public MetadataException(String message) {
+        super(message);
+    }
+
+    public MetadataException(String message, Throwable cause) {
+        super(message, cause);
+    }
+}
+
